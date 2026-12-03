@@ -6,13 +6,13 @@
 <!-- Keamanan: hanya izinkan sumber yang dipakai halaman ini (situs sendiri + Google Fonts) -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>PT Moya Multi Sarana | Distributor Alat Kesehatan, Bekasi</title>
-<meta name="description" content="PT Moya Multi Sarana, distributor alat kesehatan di Bekasi dengan fokus kardiologi intervensi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
+<title>PT Moya Multi Sarana | Distributor Alat Kesehatan Jantung dan BMHP, Bekasi</title>
+<meta name="description" content="PT Moya Multi Sarana, distributor alat kesehatan jantung dan BMHP di Bekasi dengan fokus kardiologi intervensi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
 <link rel="canonical" href="https://moyamultisarana.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PT Moya Multi Sarana">
 <meta property="og:title" content="PT Moya Multi Sarana | Distributor Alat Kesehatan">
-<meta property="og:description" content="Distributor alat kesehatan di Bekasi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
+<meta property="og:description" content="Distributor alat kesehatan jantung dan BMHP di Bekasi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
 <meta property="og:url" content="https://moyamultisarana.com/">
 <meta property="og:image" content="https://moyamultisarana.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   "@type": "Organization",
   "name": "PT Moya Multi Sarana",
   "alternateName": "Moya",
-  "description": "Distributor alat kesehatan dengan fokus kardiologi intervensi.",
+  "description": "Distributor alat kesehatan jantung dan BMHP (bahan medis habis pakai) dengan fokus kardiologi intervensi.",
   "url": "https://moyamultisarana.com/",
   "logo": "https://moyamultisarana.com/logo/moya-logo-warna.png",
   "image": "https://moyamultisarana.com/og-image.png",
@@ -127,7 +127,6 @@ section[id]{scroll-margin-top:var(--header)}
 .nav{display:none}
 .nav a{white-space:nowrap;font-size:15px;font-weight:500;color:var(--moya-text-muted);text-decoration:none;padding:12px 0;transition:color .2s ease-out}
 .nav a:hover{color:var(--moya-ink)}
-.header-cta{display:none;white-space:nowrap}
 .menu-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--moya-border);border-radius:var(--radius-md);background:var(--moya-white);color:var(--moya-ink);cursor:pointer}
 .menu-btn .i-x{display:none}
 .menu-btn[aria-expanded="true"] .i-menu{display:none}
@@ -140,7 +139,6 @@ section[id]{scroll-margin-top:var(--header)}
 @media (min-width:1024px){
   .brand img{height:48px}
   .nav{display:flex;gap:var(--space-6)}
-  .header-cta{display:inline-flex}
   .menu-btn,.mobile-nav,.mobile-nav.open{display:none}
 }
 
@@ -156,20 +154,20 @@ section[id]{scroll-margin-top:var(--header)}
 .hero-mark{position:absolute;right:-80px;top:-40px;width:520px;height:auto;max-width:none;opacity:.05;pointer-events:none;user-select:none}
 .hero-grid{position:relative;display:grid;gap:var(--space-7)}
 .hero h1{margin-bottom:var(--space-5);max-width:16ch}
-.hero .body-lg{margin-bottom:var(--space-6)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-3)}
-.hero-actions .btn{flex:1 1 200px}
+.hero .body-lg{margin-bottom:0}
 .roster{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:var(--space-5)}
 .roster-title{font-size:15px;font-weight:600;margin-bottom:var(--space-2)}
 .roster ul{list-style:none}
 .roster li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-4);padding:10px 0;border-bottom:1px solid var(--moya-border);font-size:15px;line-height:1.4}
 .roster li span{font-family:var(--font-mono);font-size:13px;color:var(--moya-text-muted);white-space:nowrap}
 .roster .link{margin-top:var(--space-4);font-size:15px}
+.facts div{padding:12px 0;border-bottom:1px solid var(--moya-border)}
+.facts dt{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--moya-text-muted);margin-bottom:2px}
+.facts dd{font-size:15px;font-weight:500;line-height:1.45}
 .hero-ekg{margin-top:var(--space-7)}
 @media (min-width:1024px){
   .hero{padding:var(--space-9) 0 var(--space-6)}
   .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:var(--space-8)}
-  .hero-actions .btn{flex:0 0 auto}
   .roster{padding:var(--space-6)}
   .hero-mark{width:720px;right:-120px;top:-80px}
 }
@@ -215,9 +213,6 @@ section[id]{scroll-margin-top:var(--header)}
 }
 
 /* ============ MITRA RS ============ */
-.mitra-big{display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--space-2) var(--space-4);margin:var(--space-5) 0}
-.mitra-big b{font-size:56px;font-weight:700;line-height:1;color:var(--moya-red-strong);letter-spacing:-.02em}
-.mitra-big span{font-size:17px;color:var(--moya-text-muted);max-width:52ch}
 .chips{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-6)}
 .chip{display:inline-flex;align-items:center;gap:var(--space-2);min-height:40px;padding:8px 14px;border:1px solid var(--moya-border);border-radius:var(--radius-pill);background:var(--moya-white);font-size:14px;color:var(--moya-ink);text-decoration:none;transition:border-color .2s ease-out,background-color .2s ease-out}
 .chip:hover{border-color:var(--moya-coral);background:var(--moya-coral-soft)}
@@ -234,8 +229,6 @@ section[id]{scroll-margin-top:var(--header)}
 }
 @media (min-width:1024px){
   .region-grid{grid-template-columns:repeat(3,1fr)}
-  .mitra-big b{font-size:72px}
-  .mitra-big span{font-size:19px}
 }
 
 /* ============ STRUKTUR ============ */
@@ -312,11 +305,10 @@ section[id]{scroll-margin-top:var(--header)}
     <nav class="nav" aria-label="Menu utama">
       <a href="#tentang">Tentang Kami</a>
       <a href="#layanan">Cara Kerja</a>
-      <a href="#mitra">Mitra RS</a>
       <a href="#struktur">Struktur</a>
+      <a href="#mitra">Mitra RS</a>
       <a href="#kontak">Kontak</a>
     </nav>
-    <a href="#kontak" class="btn btn-primary header-cta">Minta Penawaran</a>
     <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav">
       <svg class="i i-menu"><use href="#i-menu"/></svg><svg class="i i-x"><use href="#i-x"/></svg>
     </button>
@@ -324,10 +316,9 @@ section[id]{scroll-margin-top:var(--header)}
   <div class="mobile-nav" id="mobileNav">
     <a href="#tentang">Tentang Kami</a>
     <a href="#layanan">Cara Kerja</a>
-    <a href="#mitra">Mitra RS</a>
     <a href="#struktur">Struktur</a>
+    <a href="#mitra">Mitra RS</a>
     <a href="#kontak">Kontak</a>
-    <a href="#kontak" class="btn btn-primary">Minta Penawaran</a>
   </div>
 </header>
 
@@ -338,46 +329,31 @@ section[id]{scroll-margin-top:var(--header)}
   <div class="container">
     <div class="hero-grid">
       <div>
-        <h1 class="display">Alat kesehatan untuk layanan jantung rumah sakit, dari Bekasi ke 9 provinsi</h1>
-        <p class="body-lg measure">PT Moya Multi Sarana adalah distributor alat kesehatan. Bidang utama kami kardiologi intervensi: kami memasok kebutuhan cath lab untuk RS pemerintah, RS TNI, RS BUMN, dan RS swasta.</p>
-        <div class="hero-actions">
-          <a href="#kontak" class="btn btn-primary">Minta Penawaran</a>
-          <a href="#mitra" class="btn btn-secondary">Lihat 50 RS mitra</a>
-        </div>
+        <p class="label" style="margin-bottom:var(--space-4)">Distributor alat kesehatan · Bekasi</p>
+        <h1 class="display">Alat kesehatan jantung dan BMHP untuk rumah sakit di Indonesia</h1>
+        <p class="body-lg measure">PT Moya Multi Sarana mendistribusikan alat kesehatan jantung dan bahan medis habis pakai (BMHP) untuk tindakan kardiologi intervensi. Kami memasok cath lab di rumah sakit pemerintah, TNI, BUMN, dan swasta.</p>
       </div>
       <div class="roster">
-        <p class="roster-title">Sebagian rumah sakit yang bekerja sama dengan kami</p>
-        <ul>
-          <li>RSPAD Gatot Soebroto<span>Jakarta</span></li>
-          <li>RS Dr. Cipto Mangunkusumo<span>Jakarta</span></li>
-          <li>RSUP Dr. Hasan Sadikin<span>Bandung</span></li>
-          <li>RSUP Dr. Kariadi<span>Semarang</span></li>
-          <li>RSA UGM<span>Yogyakarta</span></li>
-          <li>RSUD Siti Fatimah<span>Palembang</span></li>
-          <li>RSUD AWS<span>Samarinda</span></li>
-        </ul>
-        <a class="link" href="#mitra">Daftar lengkap per wilayah <svg class="i i-20"><use href="#i-arrow-right"/></svg></a>
+        <p class="roster-title">Profil singkat</p>
+        <dl class="facts">
+          <div><dt>Bidang usaha</dt><dd>Distribusi alat kesehatan jantung dan BMHP</dd></div>
+          <div><dt>Fokus</dt><dd>Kardiologi intervensi (cath lab)</dd></div>
+          <div><dt>Pelanggan</dt><dd>RS pemerintah, RS TNI, RS BUMN, dan RS swasta</dd></div>
+          <div><dt>Kantor</dt><dd>Bintara, Bekasi Barat, Jawa Barat</dd></div>
+        </dl>
+        <a class="link" href="#tentang">Tentang perusahaan <svg class="i i-20"><use href="#i-arrow-right"/></svg></a>
       </div>
     </div>
     <svg class="ekg draw hero-ekg" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 30H470h16l8-6 8 6h14l8 8 12-36 14 44 9-16h20l10-6 10 6H1200"/></svg>
   </div>
 </section>
 
-<!-- ANGKA KUNCI -->
-<div class="stats">
-  <div class="container stats-grid">
-    <div><div class="stat-num">50</div><div class="stat-lbl">rumah sakit mitra, pemerintah dan swasta</div></div>
-    <div><div class="stat-num">9</div><div class="stat-lbl">provinsi, dari Palembang sampai Samarinda</div></div>
-    <div><div class="stat-num">21</div><div class="stat-lbl">rumah sakit mitra di luar Jabodetabek dan Banten</div></div>
-  </div>
-</div>
-
 <!-- TENTANG -->
 <section id="tentang">
   <div class="container about-grid">
     <div>
       <h2 class="h2">Tentang PT Moya Multi Sarana</h2>
-      <p class="measure muted">Kantor kami ada di Jl. Bintara Pradana, Bekasi Barat. Dari sini kami mendistribusikan alat kedokteran, perlengkapan rumah sakit, dan peralatan medis ke rumah sakit, klinik, dan fasilitas kesehatan lain, baik milik pemerintah maupun swasta.</p>
+      <p class="measure muted">Kantor kami ada di Jl. Bintara Pradana, Bekasi Barat. Dari sini kami mendistribusikan alat kesehatan jantung dan BMHP (bahan medis habis pakai), juga alat kedokteran dan perlengkapan rumah sakit lain, ke rumah sakit, klinik, dan fasilitas kesehatan milik pemerintah maupun swasta.</p>
       <p class="measure muted">Yang kami layani setiap hari adalah bagian pengadaan, dokter spesialis, dan tim cath lab. Karena itu kami memegang tiga hal: mutu barang, harga yang masuk akal untuk pengadaan, dan orang yang bisa dihubungi setelah barang sampai.</p>
       <p class="measure muted">Sebagai distributor alat kesehatan, kami mengikuti ketentuan perizinan dan tata kelola distribusi yang berlaku di Indonesia, dan terus menambah kemampuan tim agar produk yang kami bawa bisa bersaing.</p>
     </div>
@@ -405,8 +381,8 @@ section[id]{scroll-margin-top:var(--header)}
     </div>
     <div class="serve-list">
       <div class="serve-item">
-        <h3 class="h3">Cath lab adalah bidang utama kami</h3>
-        <p>Tim kami terbiasa dengan kebutuhan tindakan kardiologi intervensi. Pertanyaan teknis dari dokter atau perawat bisa dijawab oleh orang yang memang menangani produk itu.</p>
+        <h3 class="h3">Alat kesehatan jantung adalah bidang utama kami</h3>
+        <p>Tim kami terbiasa dengan kebutuhan cath lab, dari alat sampai BMHP untuk tindakan kardiologi intervensi. Pertanyaan teknis dari dokter atau perawat bisa dijawab oleh orang yang memang menangani produk itu.</p>
       </div>
       <div class="serve-item">
         <h3 class="h3">Ada pendamping produk</h3>
@@ -424,11 +400,61 @@ section[id]{scroll-margin-top:var(--header)}
   </div>
 </section>
 
+<!-- STRUKTUR -->
+<section id="struktur">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="h2">Struktur organisasi</h2>
+      <p class="muted measure">Tiga direktorat: pengembangan bisnis dan produk, penjualan, serta keuangan dan umum.</p>
+    </div>
+    <div class="org">
+      <div class="node top">Commissioner</div>
+      <div class="vl"></div>
+      <div class="node top">President Director</div>
+      <div class="vl"></div>
+      <div class="branches">
+        <div class="branch">
+          <div class="node dir">Business Development<small>Director</small></div>
+          <div class="vl"></div>
+          <div class="node">Product Manager</div>
+          <div class="vl"></div>
+          <div class="node">Product Specialist</div>
+          <div class="vl"></div>
+          <div class="node">Registry Officer</div>
+        </div>
+        <div class="branch">
+          <div class="node dir">Sales &amp; Marketing<small>Director</small></div>
+          <div class="vl"></div>
+          <div class="node">National Sales &amp; Marketing<small>Manager</small></div>
+          <div class="vl"></div>
+          <div class="node">Sales Representation Team</div>
+        </div>
+        <div class="branch">
+          <div class="node dir">Finance &amp; GA<small>Director</small></div>
+          <div class="vl"></div>
+          <div class="node">Finance &amp; Accounting<small>Manager</small></div>
+          <div class="vl"></div>
+          <div class="node">PPIC<small>Manager</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANGKA KUNCI -->
+<div class="stats">
+  <div class="container stats-grid">
+    <div><div class="stat-num">50</div><div class="stat-lbl">rumah sakit mitra, pemerintah dan swasta</div></div>
+    <div><div class="stat-num">9</div><div class="stat-lbl">provinsi, dari Palembang sampai Samarinda</div></div>
+    <div><div class="stat-num">21</div><div class="stat-lbl">rumah sakit mitra di luar Jabodetabek dan Banten</div></div>
+  </div>
+</div>
+
 <!-- MITRA RS -->
 <section id="mitra">
   <div class="container">
     <h2 class="h2">Rumah sakit yang telah bekerja sama dengan kami</h2>
-    <div class="mitra-big"><b>50</b><span>rumah sakit di 9 provinsi: RSUD dan RSUP, RS TNI dan BUMN, sampai jaringan RS swasta. Dikelompokkan per wilayah.</span></div>
+    <p class="body-lg measure" style="margin:var(--space-4) 0 var(--space-6)">RSUD dan RSUP, RS TNI dan BUMN, sampai jaringan RS swasta, dikelompokkan per wilayah.</p>
     <nav class="chips" aria-label="Lompat ke wilayah">
       <a class="chip" href="#r-jabodetabek">Jabodetabek &amp; Banten <b>29</b></a>
       <a class="chip" href="#r-jateng">Jawa Tengah &amp; DIY <b>7</b></a>
@@ -490,49 +516,8 @@ section[id]{scroll-margin-top:var(--header)}
   </div>
 </section>
 
-<!-- STRUKTUR -->
-<section id="struktur" class="bg-surface">
-  <div class="container">
-    <div class="sec-head">
-      <h2 class="h2">Struktur organisasi</h2>
-      <p class="muted measure">Tiga direktorat: pengembangan bisnis dan produk, penjualan, serta keuangan dan umum.</p>
-    </div>
-    <div class="org">
-      <div class="node top">Commissioner</div>
-      <div class="vl"></div>
-      <div class="node top">President Director</div>
-      <div class="vl"></div>
-      <div class="branches">
-        <div class="branch">
-          <div class="node dir">Business Development<small>Director</small></div>
-          <div class="vl"></div>
-          <div class="node">Product Manager</div>
-          <div class="vl"></div>
-          <div class="node">Product Specialist</div>
-          <div class="vl"></div>
-          <div class="node">Registry Officer</div>
-        </div>
-        <div class="branch">
-          <div class="node dir">Sales &amp; Marketing<small>Director</small></div>
-          <div class="vl"></div>
-          <div class="node">National Sales &amp; Marketing<small>Manager</small></div>
-          <div class="vl"></div>
-          <div class="node">Sales Representation Team</div>
-        </div>
-        <div class="branch">
-          <div class="node dir">Finance &amp; GA<small>Director</small></div>
-          <div class="vl"></div>
-          <div class="node">Finance &amp; Accounting<small>Manager</small></div>
-          <div class="vl"></div>
-          <div class="node">PPIC<small>Manager</small></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- KONTAK -->
-<section id="kontak">
+<section id="kontak" class="bg-surface">
   <div class="container contact-grid">
     <div>
       <h2 class="h2" style="margin-bottom:var(--space-4)">Minta penawaran atau tanya produk</h2>
@@ -564,15 +549,16 @@ section[id]{scroll-margin-top:var(--header)}
       <div>
         <img class="footer-logo" src="logo/moya-logo-latar-gelap.svg" alt="Logo Moya" width="76" height="48">
         <p style="font-weight:600;color:#fff">PT Moya Multi Sarana</p>
-        <p class="small" style="margin-top:4px">Distributor alat kesehatan dan peralatan medis</p>
+        <p class="small" style="margin-top:4px">Distributor alat kesehatan jantung dan BMHP</p>
       </div>
       <div>
         <p class="footer-title">Tautan</p>
         <ul class="f-links">
           <li><a href="#tentang">Tentang Kami</a></li>
           <li><a href="#layanan">Cara Kerja</a></li>
+          <li><a href="#struktur">Struktur</a></li>
           <li><a href="#mitra">Mitra RS</a></li>
-          <li><a href="#kontak">Minta Penawaran</a></li>
+          <li><a href="#kontak">Kontak</a></li>
         </ul>
       </div>
       <div>
