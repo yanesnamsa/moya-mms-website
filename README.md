@@ -14,6 +14,7 @@ Website company profile statis untuk PT. Moya Multi Sarana, distributor alat kes
 | `index.html` | Seluruh halaman website |
 | `logo/` | Logo resmi (SVG, plus PNG untuk preview link) |
 | `favicon.*`, `apple-touch-icon.png`, `icon-192/512.png`, `site.webmanifest` | Ikon tab browser dan HP (harus di root) |
+| `og-image.png` | Gambar pratinjau 1200×630 saat link website dibagikan (WhatsApp, LinkedIn, dll.) |
 | `CNAME` | Domain `moyamultisarana.com` untuk GitHub Pages |
 
 ## Mengubah konten

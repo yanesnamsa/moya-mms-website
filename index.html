@@ -14,7 +14,11 @@
 <meta property="og:title" content="PT Moya Multi Sarana | Distributor Alat Kesehatan">
 <meta property="og:description" content="Distributor alat kesehatan di Bekasi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
 <meta property="og:url" content="https://moyamultisarana.com/">
-<meta property="og:image" content="https://moyamultisarana.com/logo/moya-logo-warna.png">
+<meta property="og:image" content="https://moyamultisarana.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PT Moya Multi Sarana, distributor alat kesehatan di Bekasi">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="id_ID">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -99,7 +103,7 @@ section[id]{scroll-margin-top:var(--header)}
 .brand-name{font-size:13px;font-weight:600;line-height:1.25;color:var(--moya-ink);border-left:1px solid var(--moya-border);padding-left:var(--space-3)}
 .brand-name span{display:block;font-weight:400;color:var(--moya-text-muted)}
 .nav{display:none}
-.nav a{white-space:nowrap;font-size:15px;font-weight:500;color:var(--moya-text-muted);text-decoration:none;padding:var(--space-2) 0;transition:color .2s ease-out}
+.nav a{white-space:nowrap;font-size:15px;font-weight:500;color:var(--moya-text-muted);text-decoration:none;padding:12px 0;transition:color .2s ease-out}
 .nav a:hover{color:var(--moya-ink)}
 .header-cta{display:none;white-space:nowrap}
 .menu-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--moya-border);border-radius:var(--radius-md);background:var(--moya-white);color:var(--moya-ink);cursor:pointer}
@@ -127,7 +131,7 @@ section[id]{scroll-margin-top:var(--header)}
 
 /* ============ HERO ============ */
 .hero{position:relative;overflow:hidden;padding:var(--space-8) 0 var(--space-6)}
-.hero-mark{position:absolute;right:-80px;top:-40px;width:520px;max-width:none;opacity:.05;pointer-events:none;user-select:none}
+.hero-mark{position:absolute;right:-80px;top:-40px;width:520px;height:auto;max-width:none;opacity:.05;pointer-events:none;user-select:none}
 .hero-grid{position:relative;display:grid;gap:var(--space-7)}
 .hero h1{margin-bottom:var(--space-5);max-width:16ch}
 .hero .body-lg{margin-bottom:var(--space-6)}
@@ -236,6 +240,7 @@ section[id]{scroll-margin-top:var(--header)}
 .c-row .i{color:var(--moya-red-strong);margin-top:2px}
 .c-row .label{margin-bottom:2px}
 .c-row .val{font-weight:600;line-height:1.45}
+.c-row a.link{padding:10px 0;margin:-10px 0}
 @media (min-width:1024px){
   .contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-8);align-items:start}
   .contact-list{margin-top:0}
@@ -248,7 +253,8 @@ section[id]{scroll-margin-top:var(--header)}
 .footer-title{font-size:14px;font-weight:600;color:#fff;margin-bottom:var(--space-3)}
 .site-footer a{text-decoration:none}
 .site-footer a:hover{color:#fff;text-decoration:underline}
-.f-links{list-style:none;display:grid;gap:var(--space-2)}
+.f-links{list-style:none;display:grid;gap:0}
+.f-links a,.f-contact a{display:inline-block;padding:10px 0;margin:-6px 0}
 .f-contact{display:grid;gap:var(--space-3)}
 .f-contact div{display:flex;gap:var(--space-3);align-items:flex-start}
 .f-contact .i{color:var(--moya-red);margin-top:2px}
@@ -306,7 +312,7 @@ section[id]{scroll-margin-top:var(--header)}
 <main>
 <!-- HERO -->
 <section class="hero" id="beranda">
-  <img class="hero-mark" src="logo/moya-ikon-M-warna.svg" alt="" aria-hidden="true">
+  <img class="hero-mark" src="logo/moya-ikon-M-warna.svg" alt="" aria-hidden="true" width="520" height="520">
   <div class="container">
     <div class="hero-grid">
       <div>
