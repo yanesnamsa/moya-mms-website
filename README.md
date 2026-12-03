@@ -26,14 +26,13 @@ Untuk melihat hasilnya di komputer sebelum push, jalankan server lokal dari fold
 python -m http.server 8080
 ```
 
-## Form kontak
+## Kontak
 
-Form "Minta Penawaran" membuka aplikasi email pengunjung (`mailto:`) dengan isi pesan yang sudah terisi, ditujukan ke `customer@moyamultisarana.com`.
-Kalau nanti pesan perlu langsung masuk tanpa aplikasi email, form ini bisa diganti dengan layanan seperti Formspree atau Web3Forms.
+Bagian Kontak hanya menampilkan alamat, telepon, dan email kantor. Tidak ada form, jadi website tidak menerima atau menyimpan data pengunjung.
 
-## DNS (di Squarespace Domains)
+## DNS
 
-Email kantor memakai Google Workspace. **Jangan ubah record MX dan TXT (SPF).**
+**Jangan ubah record MX dan TXT (SPF)** karena dipakai email kantor.
 
 Record untuk website:
 

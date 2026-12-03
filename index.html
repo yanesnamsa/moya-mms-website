@@ -3,13 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PT Moya Multi Sarana — Distributor Alat Kesehatan</title>
-<meta name="description" content="PT Moya Multi Sarana — distributor resmi alat kesehatan dengan fokus kardiologi intervensi, dipercaya 50 rumah sakit pemerintah dan swasta di 9 provinsi Indonesia.">
+<!-- Keamanan: hanya izinkan sumber yang dipakai halaman ini (situs sendiri + Google Fonts) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>PT Moya Multi Sarana | Distributor Alat Kesehatan, Bekasi</title>
+<meta name="description" content="PT Moya Multi Sarana, distributor alat kesehatan di Bekasi dengan fokus kardiologi intervensi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
 <link rel="canonical" href="https://moyamultisarana.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PT Moya Multi Sarana">
-<meta property="og:title" content="PT Moya Multi Sarana — Distributor Alat Kesehatan">
-<meta property="og:description" content="Distributor resmi alat kesehatan, dipercaya 50 rumah sakit pemerintah dan swasta di 9 provinsi Indonesia.">
+<meta property="og:title" content="PT Moya Multi Sarana | Distributor Alat Kesehatan">
+<meta property="og:description" content="Distributor alat kesehatan di Bekasi. Bekerja sama dengan 50 rumah sakit pemerintah dan swasta di 9 provinsi.">
 <meta property="og:url" content="https://moyamultisarana.com/">
 <meta property="og:image" content="https://moyamultisarana.com/logo/moya-logo-warna.png">
 <meta property="og:locale" content="id_ID">
@@ -21,7 +24,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
 <style>
 /* ============ TOKENS (DESIGN.md) ============ */
 :root{
@@ -61,7 +63,7 @@ section[id]{scroll-margin-top:var(--header)}
 .i-20{width:20px;height:20px}
 
 /* Type scale (mobile → desktop) */
-.eyebrow{font-family:var(--font-mono);font-size:12px;font-weight:500;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--moya-red-strong);margin-bottom:var(--space-3)}
+.label{font-family:var(--font-mono);font-size:12px;font-weight:500;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--moya-text-muted)}
 .display{font-size:36px;font-weight:700;line-height:1.1;letter-spacing:-.01em}
 .h2{font-size:26px;font-weight:600;line-height:1.2;letter-spacing:-.005em}
 .h3{font-size:20px;font-weight:600;line-height:1.3}
@@ -69,9 +71,8 @@ section[id]{scroll-margin-top:var(--header)}
 .small{font-size:14px;line-height:1.5}
 .muted{color:var(--moya-text-muted)}
 .measure{max-width:65ch}
-.accent{color:var(--moya-red-strong)}
 @media (min-width:1024px){
-  .eyebrow{font-size:13px}
+  .label{font-size:13px}
   .display{font-size:56px}
   .h2{font-size:32px}
   .h3{font-size:22px}
@@ -82,13 +83,11 @@ section[id]{scroll-margin-top:var(--header)}
 @media (min-width:1024px){.sec-head{margin-bottom:var(--space-7)}}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:44px;padding:14px 24px;border-radius:var(--radius-md);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;border:1.5px solid transparent;transition:background-color .2s ease-out,border-color .2s ease-out,color .2s ease-out,transform .2s ease-out}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:44px;padding:14px 24px;border-radius:var(--radius-md);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;border:1.5px solid transparent;transition:background-color .2s ease-out,border-color .2s ease-out,color .2s ease-out}
 .btn-primary{background:var(--moya-red-strong);color:#fff}
 .btn-primary:hover{background:var(--moya-red-deep)}
 .btn-secondary{background:transparent;color:var(--moya-ink);border-color:var(--moya-ink)}
 .btn-secondary:hover{background:var(--moya-surface)}
-.btn-cream{background:var(--moya-cream);color:var(--moya-ink)}
-.btn-cream:hover{background:#fff}
 .link{color:var(--moya-red-strong);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .link:hover{text-decoration:underline}
 
@@ -98,11 +97,11 @@ section[id]{scroll-margin-top:var(--header)}
 .brand{display:flex;align-items:center;gap:var(--space-3);text-decoration:none;flex-shrink:0}
 .brand img{height:36px;width:auto}
 .brand-name{font-size:13px;font-weight:600;line-height:1.25;color:var(--moya-ink);border-left:1px solid var(--moya-border);padding-left:var(--space-3)}
-.brand-name span{display:block;font-family:var(--font-mono);font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--moya-text-muted)}
+.brand-name span{display:block;font-weight:400;color:var(--moya-text-muted)}
 .nav{display:none}
-.nav a{font-size:15px;font-weight:500;color:var(--moya-text-muted);text-decoration:none;padding:var(--space-2) 0;transition:color .2s ease-out}
+.nav a{white-space:nowrap;font-size:15px;font-weight:500;color:var(--moya-text-muted);text-decoration:none;padding:var(--space-2) 0;transition:color .2s ease-out}
 .nav a:hover{color:var(--moya-ink)}
-.header-cta{display:none}
+.header-cta{display:none;white-space:nowrap}
 .menu-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--moya-border);border-radius:var(--radius-md);background:var(--moya-white);color:var(--moya-ink);cursor:pointer}
 .menu-btn .i-x{display:none}
 .menu-btn[aria-expanded="true"] .i-menu{display:none}
@@ -122,86 +121,77 @@ section[id]{scroll-margin-top:var(--header)}
 /* ============ EKG motif ============ */
 .ekg{width:100%;height:48px;color:var(--moya-red);overflow:visible}
 .ekg path{fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;opacity:.5;vector-effect:non-scaling-stroke}
-.js .ekg.draw path{stroke-dasharray:1;stroke-dashoffset:1}
-.js .ekg.draw.in path{animation:ekg-draw 1.2s ease-out forwards}
+/* Satu-satunya animasi: garis EKG di hero tergambar sekali saat halaman dimuat */
+.ekg.draw path{stroke-dasharray:1;stroke-dashoffset:1;animation:ekg-draw 1.2s .2s ease-out forwards}
 @keyframes ekg-draw{to{stroke-dashoffset:0}}
 
 /* ============ HERO ============ */
 .hero{position:relative;overflow:hidden;padding:var(--space-8) 0 var(--space-6)}
 .hero-mark{position:absolute;right:-80px;top:-40px;width:520px;max-width:none;opacity:.05;pointer-events:none;user-select:none}
 .hero-grid{position:relative;display:grid;gap:var(--space-7)}
-.hero h1{margin-bottom:var(--space-5)}
+.hero h1{margin-bottom:var(--space-5);max-width:16ch}
 .hero .body-lg{margin-bottom:var(--space-6)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-3)}
 .hero-actions .btn{flex:1 1 200px}
-.hero-card{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:var(--space-5)}
-.fact{display:flex;gap:var(--space-4);align-items:flex-start;padding:var(--space-4) 0;border-bottom:1px solid var(--moya-border)}
-.fact:first-child{padding-top:0}
-.fact:last-child{border-bottom:none;padding-bottom:0}
-.fact-ic{width:44px;height:44px;border-radius:50%;background:var(--moya-coral-soft);color:var(--moya-red-strong);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.fact-lbl{font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--moya-text-muted);margin-bottom:2px}
-.fact-val{font-weight:600;line-height:1.4}
+.roster{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:var(--space-5)}
+.roster-title{font-size:15px;font-weight:600;margin-bottom:var(--space-2)}
+.roster ul{list-style:none}
+.roster li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-4);padding:10px 0;border-bottom:1px solid var(--moya-border);font-size:15px;line-height:1.4}
+.roster li span{font-family:var(--font-mono);font-size:13px;color:var(--moya-text-muted);white-space:nowrap}
+.roster .link{margin-top:var(--space-4);font-size:15px}
 .hero-ekg{margin-top:var(--space-7)}
 @media (min-width:1024px){
   .hero{padding:var(--space-9) 0 var(--space-6)}
-  .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:var(--space-8)}
+  .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:var(--space-8)}
   .hero-actions .btn{flex:0 0 auto}
-  .hero-card{padding:var(--space-6)}
+  .roster{padding:var(--space-6)}
   .hero-mark{width:720px;right:-120px;top:-80px}
 }
 
-/* ============ STATS (section gelap) ============ */
+/* ============ ANGKA (section gelap) ============ */
 .stats{background:var(--moya-ink);color:var(--moya-bg);padding:var(--space-7) 0}
-.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-6) var(--space-5)}
+.stats-grid{display:grid;gap:var(--space-6)}
 .stat-num{font-size:44px;font-weight:700;line-height:1;color:var(--moya-cream);letter-spacing:-.02em}
-.stat-lbl{font-size:14px;line-height:1.5;color:#E8DDD3;margin-top:var(--space-2)}
-.stat-wide{grid-column:span 2}
+.stat-lbl{font-size:15px;line-height:1.5;color:#E8DDD3;margin-top:var(--space-2);max-width:28ch}
 @media (min-width:768px){
-  .stats-grid{grid-template-columns:repeat(4,1fr)}
-  .stat-wide{grid-column:auto}
+  .stats-grid{grid-template-columns:repeat(3,1fr)}
   .stats-grid>div+div{border-left:1px solid rgba(255,251,245,.14);padding-left:var(--space-5)}
 }
 @media (min-width:1024px){.stat-num{font-size:56px}}
 
-/* ============ ABOUT ============ */
-.about-grid{display:grid;gap:var(--space-6)}
+/* ============ TENTANG + VISI MISI ============ */
+.about-grid{display:grid;gap:var(--space-7)}
+.about-grid .h2{margin-bottom:var(--space-5)}
 .about-grid p+p{margin-top:var(--space-4)}
-.info-card{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-lg);padding:var(--space-5);box-shadow:var(--shadow-sm)}
-.info-card .fact-val a{text-decoration:none}
-.info-card .fact-val a:hover{color:var(--moya-red-strong);text-decoration:underline}
+.visi{border-left:3px solid var(--moya-red);padding:var(--space-1) 0 var(--space-1) var(--space-5);margin-bottom:var(--space-6)}
+.visi .label{margin-bottom:var(--space-2)}
+.visi .quote{font-size:22px;font-weight:600;line-height:1.35}
+.misi{list-style:none;border-top:1px solid var(--moya-border)}
+.misi li{padding:var(--space-4) 0;border-bottom:1px solid var(--moya-border)}
+.misi b{display:block;font-weight:600;margin-bottom:2px}
+.misi span{color:var(--moya-text-muted)}
 @media (min-width:1024px){
-  .about-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--space-8);align-items:start}
-  .info-card{padding:var(--space-6)}
+  .about-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--space-9);align-items:start}
+  .visi .quote{font-size:26px}
 }
 
-/* ============ KEUNGGULAN ============ */
-.str-grid{display:grid;gap:var(--space-4)}
-.card{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-lg);padding:var(--space-5);box-shadow:var(--shadow-sm);transition:box-shadow .2s ease-out,transform .2s ease-out}
-.card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
-.feat-ic{width:52px;height:52px;border-radius:50%;background:var(--moya-coral-soft);color:var(--moya-red-strong);display:flex;align-items:center;justify-content:center;margin-bottom:var(--space-4)}
-.feat-ic .i{width:28px;height:28px}
-.card .h3{margin-bottom:var(--space-2)}
-.card p{color:var(--moya-text-muted)}
-.card-feature{background:var(--moya-maroon);border-color:var(--moya-maroon);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-6)}
-.card-feature .feat-ic{background:rgba(255,242,204,.14);color:var(--moya-cream)}
-.card-feature p{color:#F6E3DC}
-.big-row{display:flex;gap:var(--space-6);flex-wrap:wrap}
-.big-num{font-size:56px;font-weight:700;line-height:1;color:var(--moya-cream);letter-spacing:-.02em}
-.big-lbl{font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#F6E3DC;margin-top:var(--space-2)}
+/* ============ CARA KAMI MELAYANI ============ */
+.serve{display:grid;gap:var(--space-6)}
+.serve-list{border-top:1.5px solid var(--moya-ink)}
+.serve-item{display:grid;gap:var(--space-2);padding:var(--space-5) 0;border-bottom:1px solid #DCCFC5}
+.serve-item p{color:var(--moya-text-muted);max-width:60ch}
 @media (min-width:768px){
-  .str-grid{grid-template-columns:1fr 1fr;gap:var(--space-5)}
-  .card-feature{grid-column:span 2}
+  .serve-item{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:var(--space-6)}
 }
 @media (min-width:1024px){
-  .str-grid{grid-template-columns:1.15fr 1fr 1fr}
-  .card-feature{grid-column:auto;grid-row:span 2;padding:var(--space-6)}
-  .big-num{font-size:72px}
+  .serve{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:var(--space-8);align-items:start}
+  .serve .sec-head{position:sticky;top:calc(var(--header) + 32px)}
 }
 
 /* ============ MITRA RS ============ */
-.mitra-big{display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--space-2) var(--space-4);margin:var(--space-5) 0 var(--space-5)}
+.mitra-big{display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--space-2) var(--space-4);margin:var(--space-5) 0}
 .mitra-big b{font-size:56px;font-weight:700;line-height:1;color:var(--moya-red-strong);letter-spacing:-.02em}
-.mitra-big span{font-size:17px;color:var(--moya-text-muted)}
+.mitra-big span{font-size:17px;color:var(--moya-text-muted);max-width:52ch}
 .chips{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-6)}
 .chip{display:inline-flex;align-items:center;gap:var(--space-2);min-height:40px;padding:8px 14px;border:1px solid var(--moya-border);border-radius:var(--radius-pill);background:var(--moya-white);font-size:14px;color:var(--moya-ink);text-decoration:none;transition:border-color .2s ease-out,background-color .2s ease-out}
 .chip:hover{border-color:var(--moya-coral);background:var(--moya-coral-soft)}
@@ -212,7 +202,6 @@ section[id]{scroll-margin-top:var(--header)}
 .region-head .count{font-family:var(--font-mono);font-size:13px;font-weight:500;color:var(--moya-maroon);background:var(--moya-coral-soft);border-radius:var(--radius-pill);padding:4px 12px;white-space:nowrap}
 .tags{display:flex;flex-wrap:wrap;gap:var(--space-2);list-style:none}
 .tags li{font-size:14px;line-height:1.4;padding:7px 12px;border-radius:var(--radius-sm);background:var(--moya-surface);color:var(--moya-ink)}
-.mitra-note{margin-top:var(--space-5);font-size:14px;color:var(--moya-text-muted)}
 @media (min-width:768px){
   .region-grid{grid-template-columns:1fr 1fr;gap:var(--space-5)}
   .region-wide{grid-column:1/-1}
@@ -223,18 +212,10 @@ section[id]{scroll-margin-top:var(--header)}
   .mitra-big span{font-size:19px}
 }
 
-/* ============ VISI MISI ============ */
-.visi{border-left:3px solid var(--moya-red);padding:var(--space-2) 0 var(--space-2) var(--space-5);margin-bottom:var(--space-7)}
-.visi .quote{font-size:24px;font-weight:600;line-height:1.35;max-width:30ch}
-.misi-grid{display:grid;gap:var(--space-4)}
-.misi-k{font-family:var(--font-mono);font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--moya-red-strong);margin-bottom:var(--space-2)}
-@media (min-width:768px){.misi-grid{grid-template-columns:repeat(3,1fr);gap:var(--space-5)}}
-@media (min-width:1024px){.visi .quote{font-size:32px}}
-
 /* ============ STRUKTUR ============ */
 .org{display:flex;flex-direction:column;align-items:center}
 .node{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-md);padding:12px 18px;text-align:center;min-width:200px;max-width:240px;font-size:15px;font-weight:600;line-height:1.3;box-shadow:var(--shadow-sm)}
-.node small{display:block;font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--moya-text-muted);margin-top:4px}
+.node small{display:block;font-size:13px;font-weight:400;color:var(--moya-text-muted);margin-top:2px}
 .node.top{background:var(--moya-ink);border-color:var(--moya-ink);color:var(--moya-bg)}
 .node.dir{background:var(--moya-coral-soft);border-color:#F1D3C7}
 .node.dir small{color:var(--moya-maroon)}
@@ -250,31 +231,21 @@ section[id]{scroll-margin-top:var(--header)}
 
 /* ============ KONTAK ============ */
 .contact-grid{display:grid;gap:var(--space-6)}
-.contact-list{margin-top:var(--space-6)}
-.form-card{background:var(--moya-white);border:1px solid var(--moya-border);border-radius:var(--radius-lg);padding:var(--space-5);box-shadow:var(--shadow-md)}
-.form-card .h3{margin-bottom:var(--space-2)}
-.form-card>p{margin-bottom:var(--space-5)}
-.fgrid{display:grid;gap:var(--space-4)}
-.field label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
-.field label .opt{font-weight:400;color:var(--moya-text-muted)}
-.field input,.field textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--moya-border);border-radius:var(--radius-sm);background:var(--moya-bg);font-family:inherit;font-size:16px;color:var(--moya-ink);transition:border-color .2s ease-out,background-color .2s ease-out}
-.field input::placeholder,.field textarea::placeholder{color:#9A877C}
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--moya-red-strong);background:var(--moya-white)}
-.field textarea{min-height:120px;resize:vertical}
-.form-card .btn{width:100%;margin-top:var(--space-5)}
-.f-note{font-size:14px;color:var(--moya-text-muted);margin-top:var(--space-3);text-align:center}
-.f-note.ok{color:var(--moya-teal);font-weight:600}
-@media (min-width:640px){.fgrid{grid-template-columns:1fr 1fr}.field.full{grid-column:1/-1}}
+.contact-list{margin-top:var(--space-6);display:grid;gap:var(--space-5)}
+.c-row{display:flex;gap:var(--space-3);align-items:flex-start}
+.c-row .i{color:var(--moya-red-strong);margin-top:2px}
+.c-row .label{margin-bottom:2px}
+.c-row .val{font-weight:600;line-height:1.45}
 @media (min-width:1024px){
-  .contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--space-8);align-items:start}
-  .form-card{padding:var(--space-6)}
+  .contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-8);align-items:start}
+  .contact-list{margin-top:0}
 }
 
 /* ============ FOOTER ============ */
 .site-footer{background:var(--moya-ink);color:#E8DDD3;padding:var(--space-8) 0 var(--space-6)}
 .footer-grid{display:grid;gap:var(--space-6)}
 .footer-logo{height:48px;width:auto;margin-bottom:var(--space-4)}
-.footer-title{font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--moya-text-faint);margin-bottom:var(--space-3)}
+.footer-title{font-size:14px;font-weight:600;color:#fff;margin-bottom:var(--space-3)}
 .site-footer a{text-decoration:none}
 .site-footer a:hover{color:#fff;text-decoration:underline}
 .f-links{list-style:none;display:grid;gap:var(--space-2)}
@@ -284,14 +255,10 @@ section[id]{scroll-margin-top:var(--header)}
 .footer-bottom{margin-top:var(--space-7);padding-top:var(--space-5);border-top:1px solid rgba(255,251,245,.12);font-size:14px;color:var(--moya-text-faint)}
 @media (min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1.2fr}}
 
-/* ============ MOTION ============ */
-.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .4s ease-out,transform .4s ease-out}
-.js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .reveal{opacity:1;transform:none}
-  .js .ekg.draw path{stroke-dashoffset:0}
+  .ekg.draw path{stroke-dashoffset:0}
 }
 </style>
 </head>
@@ -305,27 +272,18 @@ section[id]{scroll-margin-top:var(--header)}
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
   <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></symbol>
-  <symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></symbol>
-  <symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 6v4M14 8h-4"/><path d="M14 22v-4a2 2 0 0 0-4 0v4"/><path d="M18 22V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v17"/><path d="M18 11h2a2 2 0 0 1 2 2v9H2v-9a2 2 0 0 1 2-2h2"/></symbol>
-  <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M19.27 13.73A2.5 2.5 0 0 0 17.5 13h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1.5c0-.66-.26-1.3-.73-1.77Z"/><path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-3-3c-1.66 0-3 1-3 3s1 2 1 3.5V13"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
-  <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-trending-up" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
-  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></symbol>
 </svg>
 
 <!-- HEADER -->
 <header class="site-header">
   <div class="container header-inner">
-    <a href="#beranda" class="brand" aria-label="PT Moya Multi Sarana — Beranda">
+    <a href="#beranda" class="brand" aria-label="PT Moya Multi Sarana, kembali ke atas">
       <img src="logo/moya-logo-warna.svg" alt="Logo Moya" width="70" height="44">
-      <div class="brand-name">PT Moya Multi Sarana<span>Distributor Alkes</span></div>
+      <div class="brand-name">PT Moya Multi Sarana<span>Distributor alat kesehatan</span></div>
     </a>
     <nav class="nav" aria-label="Menu utama">
       <a href="#tentang">Tentang Kami</a>
-      <a href="#keunggulan">Keunggulan</a>
+      <a href="#layanan">Cara Kerja</a>
       <a href="#mitra">Mitra RS</a>
       <a href="#struktur">Struktur</a>
       <a href="#kontak">Kontak</a>
@@ -337,7 +295,7 @@ section[id]{scroll-margin-top:var(--header)}
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="#tentang">Tentang Kami</a>
-    <a href="#keunggulan">Keunggulan</a>
+    <a href="#layanan">Cara Kerja</a>
     <a href="#mitra">Mitra RS</a>
     <a href="#struktur">Struktur</a>
     <a href="#kontak">Kontak</a>
@@ -352,27 +310,25 @@ section[id]{scroll-margin-top:var(--header)}
   <div class="container">
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">Distributor resmi alat kesehatan</p>
-        <h1 class="display">Mitra <span class="accent">terpercaya</span> rumah sakit di Indonesia</h1>
-        <p class="body-lg measure">PT Moya Multi Sarana menyediakan alat kedokteran, perlengkapan rumah sakit, dan peralatan medis bermutu dengan harga kompetitif — melayani rumah sakit pemerintah maupun swasta.</p>
+        <h1 class="display">Alat kesehatan untuk layanan jantung rumah sakit, dari Bekasi ke 9 provinsi</h1>
+        <p class="body-lg measure">PT Moya Multi Sarana adalah distributor alat kesehatan. Bidang utama kami kardiologi intervensi: kami memasok kebutuhan cath lab untuk RS pemerintah, RS TNI, RS BUMN, dan RS swasta.</p>
         <div class="hero-actions">
           <a href="#kontak" class="btn btn-primary">Minta Penawaran</a>
-          <a href="#mitra" class="btn btn-secondary">Lihat Mitra RS</a>
+          <a href="#mitra" class="btn btn-secondary">Lihat 50 RS mitra</a>
         </div>
       </div>
-      <div class="hero-card">
-        <div class="fact">
-          <div class="fact-ic"><svg class="i"><use href="#i-heart-pulse"/></svg></div>
-          <div><div class="fact-lbl">Fokus</div><div class="fact-val">Kardiologi intervensi</div></div>
-        </div>
-        <div class="fact">
-          <div class="fact-ic"><svg class="i"><use href="#i-hospital"/></svg></div>
-          <div><div class="fact-lbl">Melayani</div><div class="fact-val">RS pemerintah, TNI, BUMN &amp; swasta</div></div>
-        </div>
-        <div class="fact">
-          <div class="fact-ic"><svg class="i"><use href="#i-map-pin"/></svg></div>
-          <div><div class="fact-lbl">Kantor pusat</div><div class="fact-val">Bekasi Barat, Jawa Barat</div></div>
-        </div>
+      <div class="roster">
+        <p class="roster-title">Sebagian rumah sakit yang bekerja sama dengan kami</p>
+        <ul>
+          <li>RSPAD Gatot Soebroto<span>Jakarta</span></li>
+          <li>RS Dr. Cipto Mangunkusumo<span>Jakarta</span></li>
+          <li>RSUP Dr. Hasan Sadikin<span>Bandung</span></li>
+          <li>RSUP Dr. Kariadi<span>Semarang</span></li>
+          <li>RSA UGM<span>Yogyakarta</span></li>
+          <li>RSUD Siti Fatimah<span>Palembang</span></li>
+          <li>RSUD AWS<span>Samarinda</span></li>
+        </ul>
+        <a class="link" href="#mitra">Daftar lengkap per wilayah <svg class="i i-20"><use href="#i-arrow-right"/></svg></a>
       </div>
     </div>
     <svg class="ekg draw hero-ekg" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 30H470h16l8-6 8 6h14l8 8 12-36 14 44 9-16h20l10-6 10 6H1200"/></svg>
@@ -382,82 +338,59 @@ section[id]{scroll-margin-top:var(--header)}
 <!-- ANGKA KUNCI -->
 <div class="stats">
   <div class="container stats-grid">
-    <div><div class="stat-num">50</div><div class="stat-lbl">Rumah sakit mitra</div></div>
-    <div><div class="stat-num">9</div><div class="stat-lbl">Provinsi terlayani</div></div>
-    <div class="stat-wide"><div class="stat-num">3K</div><div class="stat-lbl">Kualitas · Kompetitif · Konsumen</div></div>
-    <div class="stat-wide"><div class="stat-num" style="font-size:inherit"><svg class="i" style="width:44px;height:44px;color:var(--moya-cream)"><use href="#i-stamp"/></svg></div><div class="stat-lbl">Distributor resmi, patuh regulasi alat kesehatan</div></div>
+    <div><div class="stat-num">50</div><div class="stat-lbl">rumah sakit mitra, pemerintah dan swasta</div></div>
+    <div><div class="stat-num">9</div><div class="stat-lbl">provinsi, dari Palembang sampai Samarinda</div></div>
+    <div><div class="stat-num">21</div><div class="stat-lbl">rumah sakit mitra di luar Jabodetabek dan Banten</div></div>
   </div>
 </div>
 
 <!-- TENTANG -->
 <section id="tentang">
   <div class="container about-grid">
-    <div class="reveal">
-      <p class="eyebrow">Tentang kami</p>
-      <h2 class="h2" style="margin-bottom:var(--space-5)">Distributor alat kesehatan yang andal dan terpercaya</h2>
-      <p class="measure muted">PT Moya Multi Sarana adalah perusahaan distribusi alat kesehatan yang melayani kebutuhan rumah sakit, klinik, dan fasilitas pelayanan kesehatan di Indonesia, baik instansi pemerintah maupun swasta. Kami menyediakan beragam alat kedokteran, perlengkapan rumah sakit, serta peralatan medis lainnya dengan standar mutu yang terjamin dan harga yang kompetitif.</p>
-      <p class="measure muted">Sebagai distributor resmi alat kesehatan, kami berkomitmen penuh terhadap setiap ketentuan regulasi yang berlaku di Indonesia, termasuk standar perizinan dan tata kelola distribusi alat kesehatan. Komitmen ini kami wujudkan dengan terus mengembangkan kapabilitas perusahaan agar mampu menghadirkan produk kesehatan berkualitas yang dapat bersaing di pasar nasional maupun global.</p>
+    <div>
+      <h2 class="h2">Tentang PT Moya Multi Sarana</h2>
+      <p class="measure muted">Kantor kami ada di Jl. Bintara Pradana, Bekasi Barat. Dari sini kami mendistribusikan alat kedokteran, perlengkapan rumah sakit, dan peralatan medis ke rumah sakit, klinik, dan fasilitas kesehatan lain, baik milik pemerintah maupun swasta.</p>
+      <p class="measure muted">Yang kami layani setiap hari adalah bagian pengadaan, dokter spesialis, dan tim cath lab. Karena itu kami memegang tiga hal: mutu barang, harga yang masuk akal untuk pengadaan, dan orang yang bisa dihubungi setelah barang sampai.</p>
+      <p class="measure muted">Sebagai distributor alat kesehatan, kami mengikuti ketentuan perizinan dan tata kelola distribusi yang berlaku di Indonesia, dan terus menambah kemampuan tim agar produk yang kami bawa bisa bersaing.</p>
     </div>
-    <div class="info-card reveal">
-      <div class="fact">
-        <div class="fact-ic"><svg class="i"><use href="#i-building"/></svg></div>
-        <div><div class="fact-lbl">Kantor pusat</div><div class="fact-val">Jl. Bintara Pradana No. 10, Bintara, Bekasi Barat, Jawa Barat</div></div>
+    <div>
+      <div class="visi">
+        <p class="label">Visi</p>
+        <p class="quote">Menjadi distributor alat kesehatan yang andal, terpercaya, dan berdaya saing di Indonesia.</p>
       </div>
-      <div class="fact">
-        <div class="fact-ic"><svg class="i"><use href="#i-phone"/></svg></div>
-        <div><div class="fact-lbl">Telepon</div><div class="fact-val"><a href="tel:+62218847557">021 – 884 7557</a></div></div>
-      </div>
-      <div class="fact">
-        <div class="fact-ic"><svg class="i"><use href="#i-mail"/></svg></div>
-        <div><div class="fact-lbl">Email</div><div class="fact-val"><a href="mailto:customer@moyamultisarana.com">customer@moyamultisarana.com</a></div></div>
-      </div>
-      <div class="fact">
-        <div class="fact-ic"><svg class="i"><use href="#i-heart-pulse"/></svg></div>
-        <div><div class="fact-lbl">Bidang usaha</div><div class="fact-val">Distribusi alat kesehatan &amp; peralatan medis</div></div>
-      </div>
+      <p class="label" style="margin-bottom:var(--space-3)">Misi</p>
+      <ul class="misi">
+        <li><b>Kualitas</b><span>Menyediakan alat kesehatan bermutu dengan standar keamanan yang terjamin.</span></li>
+        <li><b>Kompetitif</b><span>Menghadirkan produk dan layanan yang bisa bersaing di pasar alat kesehatan.</span></li>
+        <li><b>Konsumen</b><span>Memberikan pelayanan terbaik untuk setiap konsumen kami.</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- KEUNGGULAN -->
-<section id="keunggulan" class="bg-surface">
-  <div class="container">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Keunggulan kami</p>
-      <h2 class="h2">Mengapa rumah sakit memilih kami</h2>
-      <p class="body-lg measure">Kami membangun kemitraan jangka panjang dengan rumah sakit melalui kepatuhan, keahlian, dan pelayanan.</p>
+<!-- CARA KAMI BEKERJA -->
+<section id="layanan" class="bg-surface">
+  <div class="container serve">
+    <div class="sec-head">
+      <h2 class="h2">Cara kami melayani rumah sakit</h2>
+      <p class="muted">Empat hal yang membedakan cara kerja kami dari sekadar mengirim barang.</p>
     </div>
-    <div class="str-grid">
-      <div class="card card-feature reveal">
-        <div>
-          <div class="feat-ic"><svg class="i"><use href="#i-hospital"/></svg></div>
-          <h3 class="h3">Jaringan rumah sakit yang luas</h3>
-          <p>Dipercaya rumah sakit pemerintah, TNI, BUMN, hingga jaringan rumah sakit swasta — dari Sumatera, Jawa, Bali, hingga Kalimantan.</p>
-        </div>
-        <div class="big-row">
-          <div><div class="big-num">50</div><div class="big-lbl">Rumah sakit</div></div>
-          <div><div class="big-num">9</div><div class="big-lbl">Provinsi</div></div>
-        </div>
+    <div class="serve-list">
+      <div class="serve-item">
+        <h3 class="h3">Cath lab adalah bidang utama kami</h3>
+        <p>Tim kami terbiasa dengan kebutuhan tindakan kardiologi intervensi. Pertanyaan teknis dari dokter atau perawat bisa dijawab oleh orang yang memang menangani produk itu.</p>
       </div>
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-heart-pulse"/></svg></div>
-        <h3 class="h3">Fokus kardiologi intervensi</h3>
-        <p>Berpengalaman memenuhi kebutuhan alat kesehatan untuk layanan kardiologi intervensi dan cath lab rumah sakit.</p>
+      <div class="serve-item">
+        <h3 class="h3">Ada pendamping produk</h3>
+        <p>Product manager dan product specialist kami datang ke rumah sakit, mulai dari pengenalan produk sampai pendampingan saat produk dipakai.</p>
       </div>
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-stamp"/></svg></div>
-        <h3 class="h3">Patuh regulasi</h3>
-        <p>Distributor resmi yang berkomitmen pada ketentuan perizinan dan tata kelola distribusi alat kesehatan, didukung petugas registrasi khusus.</p>
+      <div class="serve-item">
+        <h3 class="h3">Registrasi diurus tim sendiri</h3>
+        <p>Kami punya registry officer yang khusus menangani perizinan produk, jadi urusan dokumen tidak dibebankan ke rumah sakit.</p>
       </div>
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-users"/></svg></div>
-        <h3 class="h3">Pendampingan tim produk</h3>
-        <p>Product manager dan product specialist kami mendampingi rumah sakit, dari pengenalan produk hingga dukungan penggunaan di lapangan.</p>
-      </div>
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-globe"/></svg></div>
-        <h3 class="h3">Mitra produsen internasional</h3>
-        <p>Bekerja sama langsung dengan produsen alat kesehatan internasional, termasuk kemitraan OEM untuk merek milik perusahaan sendiri.</p>
+      <div class="serve-item">
+        <h3 class="h3">Langsung dari produsen</h3>
+        <p>Kami bekerja sama langsung dengan produsen alat kesehatan dari luar negeri, termasuk kerja sama OEM untuk merek milik perusahaan sendiri.</p>
       </div>
     </div>
   </div>
@@ -466,11 +399,8 @@ section[id]{scroll-margin-top:var(--header)}
 <!-- MITRA RS -->
 <section id="mitra">
   <div class="container">
-    <div class="reveal">
-      <p class="eyebrow">Mitra rumah sakit</p>
-      <h2 class="h2">Rumah sakit yang telah bekerja sama dengan kami</h2>
-      <div class="mitra-big"><b>50</b><span>rumah sakit di 9 provinsi — RS umum daerah &amp; pusat, RS TNI &amp; BUMN, hingga jaringan RS swasta.</span></div>
-    </div>
+    <h2 class="h2">Rumah sakit yang telah bekerja sama dengan kami</h2>
+    <div class="mitra-big"><b>50</b><span>rumah sakit di 9 provinsi: RSUD dan RSUP, RS TNI dan BUMN, sampai jaringan RS swasta. Dikelompokkan per wilayah.</span></div>
     <nav class="chips" aria-label="Lompat ke wilayah">
       <a class="chip" href="#r-jabodetabek">Jabodetabek &amp; Banten <b>29</b></a>
       <a class="chip" href="#r-jateng">Jawa Tengah &amp; DIY <b>7</b></a>
@@ -481,7 +411,7 @@ section[id]{scroll-margin-top:var(--header)}
       <a class="chip" href="#r-kalimantan">Kalimantan <b>1</b></a>
     </nav>
     <div class="region-grid">
-      <div class="region region-wide reveal" id="r-jabodetabek">
+      <div class="region region-wide" id="r-jabodetabek">
         <div class="region-head"><h3 class="h3">Jabodetabek &amp; Banten</h3><span class="count">29 RS</span></div>
         <ul class="tags">
           <li>RSPAD Gatot Soebroto</li><li>RS Dr. Cipto Mangunkusumo</li><li>RS Pusat Pertamina</li><li>RS Krakatau Medika</li>
@@ -494,80 +424,52 @@ section[id]{scroll-margin-top:var(--header)}
           <li>RS Mitra Keluarga Bintaro</li><li>RS Primaya Kelapa Gading</li><li>RS Primaya Bekasi Timur</li><li>RS Primaya Bekasi Barat</li>
         </ul>
       </div>
-      <div class="region reveal" id="r-jateng">
+      <div class="region" id="r-jateng">
         <div class="region-head"><h3 class="h3">Jawa Tengah &amp; DIY</h3><span class="count">7 RS</span></div>
         <ul class="tags">
           <li>RSUP Dr. Kariadi Semarang</li><li>RSUD Tugurejo Semarang</li><li>RSUD Tidar Magelang</li><li>RSU Islam Klaten</li>
           <li>RS PKU Muhammadiyah Gombong</li><li>RSA UGM Yogyakarta</li><li>RS PKU Muhammadiyah Gamping</li>
         </ul>
       </div>
-      <div class="region reveal" id="r-jabar">
+      <div class="region" id="r-jabar">
         <div class="region-head"><h3 class="h3">Jawa Barat</h3><span class="count">4 RS</span></div>
         <ul class="tags">
           <li>RSUP Dr. Hasan Sadikin Bandung</li><li>RSUD Cibabat Cimahi</li><li>RS Advent Bandung</li><li>RS Mandaya Karawang</li>
         </ul>
       </div>
-      <div class="region reveal" id="r-jatim">
+      <div class="region" id="r-jatim">
         <div class="region-head"><h3 class="h3">Jawa Timur</h3><span class="count">4 RS</span></div>
         <ul class="tags">
           <li>RS Islam Jemursari Surabaya</li><li>RS Adi Husada Undaan Surabaya</li><li>RKZ Surabaya</li><li>RS Mitra Keluarga Waru</li>
         </ul>
       </div>
-      <div class="region reveal" id="r-bali">
+      <div class="region" id="r-bali">
         <div class="region-head"><h3 class="h3">Bali</h3><span class="count">4 RS</span></div>
         <ul class="tags">
           <li>RSUD Mangusada</li><li>RSUD Buleleng</li><li>RSUD Tabanan</li><li>RS Kasih Ibu Bali</li>
         </ul>
       </div>
-      <div class="region reveal" id="r-sumatera">
+      <div class="region" id="r-sumatera">
         <div class="region-head"><h3 class="h3">Sumatera</h3><span class="count">1 RS</span></div>
         <ul class="tags"><li>RSUD Siti Fatimah Palembang</li></ul>
       </div>
-      <div class="region reveal" id="r-kalimantan">
+      <div class="region" id="r-kalimantan">
         <div class="region-head"><h3 class="h3">Kalimantan</h3><span class="count">1 RS</span></div>
         <ul class="tags"><li>RSUD AWS Samarinda</li></ul>
       </div>
     </div>
-    <svg class="ekg draw" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" style="margin-top:var(--space-8)"><path pathLength="1" d="M0 30H700h16l8-6 8 6h14l8 8 12-36 14 44 9-16h20l10-6 10 6H1200"/></svg>
-  </div>
-</section>
-
-<!-- VISI MISI -->
-<section id="visi-misi" class="bg-surface">
-  <div class="container">
-    <div class="visi reveal">
-      <p class="eyebrow">Visi</p>
-      <p class="quote">Menjadi distributor alat kesehatan yang andal, terpercaya, dan berdaya saing di Indonesia.</p>
-    </div>
-    <p class="eyebrow reveal">Misi</p>
-    <div class="misi-grid">
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-shield-check"/></svg></div>
-        <p class="misi-k">Kualitas</p>
-        <p>Menyediakan alat kesehatan bermutu dengan standar keamanan yang terjamin.</p>
-      </div>
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-trending-up"/></svg></div>
-        <p class="misi-k">Kompetitif</p>
-        <p>Menghadirkan produk dan layanan dengan keunggulan yang kompetitif di pasar alat kesehatan.</p>
-      </div>
-      <div class="card reveal">
-        <div class="feat-ic"><svg class="i"><use href="#i-headset"/></svg></div>
-        <p class="misi-k">Konsumen</p>
-        <p>Memberikan pelayanan terbaik untuk setiap konsumen kami.</p>
-      </div>
-    </div>
+    <svg class="ekg" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" style="margin-top:var(--space-8)"><path d="M0 30H700h16l8-6 8 6h14l8 8 12-36 14 44 9-16h20l10-6 10 6H1200"/></svg>
   </div>
 </section>
 
 <!-- STRUKTUR -->
-<section id="struktur">
+<section id="struktur" class="bg-surface">
   <div class="container">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Struktur organisasi</p>
-      <h2 class="h2">Tim di balik layanan kami</h2>
+    <div class="sec-head">
+      <h2 class="h2">Struktur organisasi</h2>
+      <p class="muted measure">Tiga direktorat: pengembangan bisnis dan produk, penjualan, serta keuangan dan umum.</p>
     </div>
-    <div class="org reveal">
+    <div class="org">
       <div class="node top">Commissioner</div>
       <div class="vl"></div>
       <div class="node top">President Director</div>
@@ -602,42 +504,27 @@ section[id]{scroll-margin-top:var(--header)}
 </section>
 
 <!-- KONTAK -->
-<section id="kontak" class="bg-surface">
+<section id="kontak">
   <div class="container contact-grid">
-    <div class="reveal">
-      <p class="eyebrow">Kontak</p>
-      <h2 class="h2" style="margin-bottom:var(--space-4)">Siap melayani kebutuhan rumah sakit Anda</h2>
-      <p class="body-lg measure">Hubungi tim kami untuk informasi dan penawaran alat kesehatan.</p>
-      <div class="contact-list">
-        <div class="fact">
-          <div class="fact-ic"><svg class="i"><use href="#i-map-pin"/></svg></div>
-          <div><div class="fact-lbl">Alamat</div><div class="fact-val">Jl. Bintara Pradana No. 10, Bintara, Bekasi Barat, Jawa Barat</div>
-          <a class="link small" style="margin-top:6px" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Bintara+Pradana+No.+10%2C+Bintara%2C+Bekasi+Barat" target="_blank" rel="noopener">Buka di Google Maps <svg class="i i-20"><use href="#i-arrow-right"/></svg></a></div>
-        </div>
-        <div class="fact">
-          <div class="fact-ic"><svg class="i"><use href="#i-phone"/></svg></div>
-          <div><div class="fact-lbl">Telepon</div><div class="fact-val"><a class="link" href="tel:+62218847557">021 – 884 7557</a></div></div>
-        </div>
-        <div class="fact">
-          <div class="fact-ic"><svg class="i"><use href="#i-mail"/></svg></div>
-          <div><div class="fact-lbl">Email</div><div class="fact-val"><a class="link" href="mailto:customer@moyamultisarana.com" style="overflow-wrap:anywhere">customer@moyamultisarana.com</a></div></div>
-        </div>
-      </div>
+    <div>
+      <h2 class="h2" style="margin-bottom:var(--space-4)">Minta penawaran atau tanya produk</h2>
+      <p class="body-lg measure">Telepon kantor atau kirim email. Sebutkan nama rumah sakit dan kebutuhannya supaya tim kami bisa langsung menyiapkan jawaban.</p>
     </div>
-    <form class="form-card reveal" id="quoteForm">
-      <h3 class="h3">Minta Penawaran</h3>
-      <p class="small muted">Isi data berikut, lalu pesan akan dibuka di aplikasi email Anda.</p>
-      <div class="fgrid">
-        <div class="field"><label for="f-nama">Nama</label><input id="f-nama" name="nama" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="f-inst">Instansi / RS</label><input id="f-inst" name="instansi" type="text" autocomplete="organization" required></div>
-        <div class="field"><label for="f-jab">Jabatan <span class="opt">(opsional)</span></label><input id="f-jab" name="jabatan" type="text" autocomplete="organization-title"></div>
-        <div class="field"><label for="f-wa">No. WhatsApp</label><input id="f-wa" name="wa" type="tel" autocomplete="tel" inputmode="tel" placeholder="08xx xxxx xxxx" required></div>
-        <div class="field full"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="nama@instansi.com" required></div>
-        <div class="field full"><label for="f-msg">Pesan / kebutuhan</label><textarea id="f-msg" name="pesan" placeholder="Sampaikan kebutuhan alat kesehatan atau pertanyaan Anda" required></textarea></div>
-      </div>
-      <button type="submit" class="btn btn-primary">Kirim Permintaan <svg class="i i-20"><use href="#i-arrow-right"/></svg></button>
-      <p class="f-note" id="fNote">Tujuan: customer@moyamultisarana.com</p>
-    </form>
+    <div class="contact-list">
+        <div class="c-row">
+          <svg class="i"><use href="#i-map-pin"/></svg>
+          <div><p class="label">Alamat</p><p class="val">Jl. Bintara Pradana No. 10, Bintara, Bekasi Barat, Jawa Barat</p>
+          <a class="link small" style="margin-top:6px" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Bintara+Pradana+No.+10%2C+Bintara%2C+Bekasi+Barat" target="_blank" rel="noopener">Buka di Google Maps</a></div>
+        </div>
+        <div class="c-row">
+          <svg class="i"><use href="#i-phone"/></svg>
+          <div><p class="label">Telepon</p><p class="val"><a class="link" href="tel:+62218847557">021-884 7557</a></p></div>
+        </div>
+        <div class="c-row">
+          <svg class="i"><use href="#i-mail"/></svg>
+          <div><p class="label">Email</p><p class="val"><a class="link" href="mailto:customer@moyamultisarana.com" style="overflow-wrap:anywhere">customer@moyamultisarana.com</a></p></div>
+        </div>
+    </div>
   </div>
 </section>
 </main>
@@ -649,13 +536,13 @@ section[id]{scroll-margin-top:var(--header)}
       <div>
         <img class="footer-logo" src="logo/moya-logo-latar-gelap.svg" alt="Logo Moya" width="76" height="48">
         <p style="font-weight:600;color:#fff">PT Moya Multi Sarana</p>
-        <p class="small" style="margin-top:4px">Distributor alat kesehatan &amp; peralatan medis</p>
+        <p class="small" style="margin-top:4px">Distributor alat kesehatan dan peralatan medis</p>
       </div>
       <div>
         <p class="footer-title">Tautan</p>
         <ul class="f-links">
           <li><a href="#tentang">Tentang Kami</a></li>
-          <li><a href="#keunggulan">Keunggulan</a></li>
+          <li><a href="#layanan">Cara Kerja</a></li>
           <li><a href="#mitra">Mitra RS</a></li>
           <li><a href="#kontak">Minta Penawaran</a></li>
         </ul>
@@ -664,7 +551,7 @@ section[id]{scroll-margin-top:var(--header)}
         <p class="footer-title">Kontak</p>
         <div class="f-contact small">
           <div><svg class="i i-20"><use href="#i-map-pin"/></svg><span>Jl. Bintara Pradana No. 10, Bintara, Bekasi Barat, Jawa Barat</span></div>
-          <div><svg class="i i-20"><use href="#i-phone"/></svg><a href="tel:+62218847557">021 – 884 7557</a></div>
+          <div><svg class="i i-20"><use href="#i-phone"/></svg><a href="tel:+62218847557">021-884 7557</a></div>
           <div><svg class="i i-20"><use href="#i-mail"/></svg><a href="mailto:customer@moyamultisarana.com" style="overflow-wrap:anywhere">customer@moyamultisarana.com</a></div>
         </div>
       </div>
@@ -685,37 +572,6 @@ function setMenu(open) {
 menuBtn.addEventListener('click', () => setMenu(!mobileNav.classList.contains('open')));
 mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-
-// Muncul saat scroll (sekali saja) + garis EKG tergambar
-const targets = document.querySelectorAll('.reveal, .ekg.draw');
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-  }, { threshold: 0.12 });
-  targets.forEach(el => io.observe(el));
-} else {
-  targets.forEach(el => el.classList.add('in'));
-}
-
-// Form "Minta Penawaran" → aplikasi email
-const form = document.getElementById('quoteForm');
-const fNote = document.getElementById('fNote');
-form.addEventListener('submit', e => {
-  e.preventDefault();
-  const d = new FormData(form);
-  const subject = 'Permintaan Penawaran — ' + d.get('instansi');
-  const body =
-    'Nama: ' + d.get('nama') + '\n' +
-    'Instansi / RS: ' + d.get('instansi') + '\n' +
-    'Jabatan: ' + (d.get('jabatan') || '-') + '\n' +
-    'No. WhatsApp: ' + d.get('wa') + '\n' +
-    'Email: ' + d.get('email') + '\n\n' +
-    d.get('pesan');
-  window.location.href = 'mailto:customer@moyamultisarana.com?subject=' +
-    encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  fNote.textContent = 'Aplikasi email Anda sedang dibuka. Jika tidak terbuka, kirim langsung ke customer@moyamultisarana.com.';
-  fNote.classList.add('ok');
-});
 
 document.getElementById('year').textContent = new Date().getFullYear();
 </script>
