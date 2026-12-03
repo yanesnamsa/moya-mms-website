@@ -1,0 +1,9 @@
+# Dokumen internal: tetap ada di komputer, tidak ikut ke repo public / website
+CLAUDE.md
+DESIGN.md
+.claude/
+
+# File sistem
+Thumbs.db
+desktop.ini
+.DS_Store

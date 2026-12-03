@@ -4,17 +4,31 @@ Website company profile statis untuk PT. Moya Multi Sarana, distributor alat kes
 
 - **Live:** https://moyamultisarana.com
 - **Hosting:** GitHub Pages (branch `main`, folder root)
-- **Isi:** satu file `index.html` (HTML + CSS + JS, tanpa build step)
+- **Isi:** satu halaman `index.html` (HTML + CSS + JS, tanpa build step)
+- **Panduan desain:** `DESIGN.md` (warna, font, komponen, ikon). Disimpan lokal saja, tidak ikut ke repo.
+
+## Struktur file
+
+| Path | Isi |
+|---|---|
+| `index.html` | Seluruh halaman website |
+| `logo/` | Logo resmi (SVG, plus PNG untuk preview link) |
+| `favicon.*`, `apple-touch-icon.png`, `icon-192/512.png`, `site.webmanifest` | Ikon tab browser dan HP (harus di root) |
+| `CNAME` | Domain `moyamultisarana.com` untuk GitHub Pages |
 
 ## Mengubah konten
 
 Edit `index.html`, lalu commit dan push ke `main`. GitHub Pages akan memperbarui website dalam 1–2 menit.
 
-Untuk melihat hasilnya di komputer sebelum push, cukup buka `index.html` di browser.
+Untuk melihat hasilnya di komputer sebelum push, jalankan server lokal dari folder ini (supaya logo dan favicon ikut tampil), lalu buka http://localhost:8080:
+
+```
+python -m http.server 8080
+```
 
 ## Form kontak
 
-Form "Kirim Pesan" membuka aplikasi email pengunjung (`mailto:`) dengan isi pesan yang sudah terisi, ditujukan ke `customer@moyamultisarana.com`.
+Form "Minta Penawaran" membuka aplikasi email pengunjung (`mailto:`) dengan isi pesan yang sudah terisi, ditujukan ke `customer@moyamultisarana.com`.
 Kalau nanti pesan perlu langsung masuk tanpa aplikasi email, form ini bisa diganti dengan layanan seperti Formspree atau Web3Forms.
 
 ## DNS (di Squarespace Domains)
