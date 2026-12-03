@@ -127,6 +127,11 @@ section[id]{scroll-margin-top:var(--header)}
 .nav{display:none}
 .nav a{white-space:nowrap;font-size:15px;font-weight:500;color:var(--moya-text-muted);text-decoration:none;padding:12px 0;transition:color .2s ease-out}
 .nav a:hover{color:var(--moya-ink)}
+.header-right{display:flex;align-items:center;gap:var(--space-3)}
+.lang{display:inline-flex;padding:3px;border:1px solid var(--moya-border);border-radius:var(--radius-pill);background:var(--moya-white)}
+.lang button{min-width:40px;height:36px;padding:0 8px;border:0;border-radius:var(--radius-pill);background:transparent;font-family:var(--font-mono);font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--moya-text-muted);cursor:pointer;transition:background-color .2s ease-out,color .2s ease-out}
+.lang button:hover{color:var(--moya-ink)}
+.lang button[aria-pressed="true"]{background:var(--moya-ink);color:var(--moya-bg)}
 .menu-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--moya-border);border-radius:var(--radius-md);background:var(--moya-white);color:var(--moya-ink);cursor:pointer}
 .menu-btn .i-x{display:none}
 .menu-btn[aria-expanded="true"] .i-menu{display:none}
@@ -309,9 +314,15 @@ section[id]{scroll-margin-top:var(--header)}
       <a href="#mitra">Mitra RS</a>
       <a href="#kontak">Kontak</a>
     </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav">
-      <svg class="i i-menu"><use href="#i-menu"/></svg><svg class="i i-x"><use href="#i-x"/></svg>
-    </button>
+    <div class="header-right">
+      <div class="lang" role="group" aria-label="Pilih bahasa">
+        <button type="button" data-lang="id" aria-pressed="true" lang="id" title="Bahasa Indonesia">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="i i-menu"><use href="#i-menu"/></svg><svg class="i i-x"><use href="#i-x"/></svg>
+      </button>
+    </div>
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="#tentang">Tentang Kami</a>
@@ -574,13 +585,133 @@ section[id]{scroll-margin-top:var(--header)}
 </footer>
 
 <script>
+// ===== Bahasa: teks Indonesia ada di HTML (default), terjemahan Inggris di kamus ini =====
+const EN = {
+  'Distributor alat kesehatan': 'Medical device distributor',
+  'Tentang Kami': 'About Us',
+  'Cara Kerja': 'How We Work',
+  'Struktur': 'Organization',
+  'Mitra RS': 'Partner Hospitals',
+  'Kontak': 'Contact',
+  'Alat kesehatan jantung dan BMHP untuk rumah sakit di Indonesia': 'Cardiac medical devices and consumables for hospitals in Indonesia',
+  'PT Moya Multi Sarana mendistribusikan alat kesehatan jantung dan bahan medis habis pakai (BMHP) untuk tindakan kardiologi intervensi. Kami memasok cath lab di rumah sakit pemerintah, TNI, BUMN, dan swasta.':
+    'PT Moya Multi Sarana distributes cardiac medical devices and medical consumables for interventional cardiology procedures. We supply cath labs at government, military (TNI), state-owned (BUMN), and private hospitals.',
+  'Profil singkat': 'At a glance',
+  'Bidang usaha': 'Business',
+  'Distribusi alat kesehatan jantung dan BMHP': 'Distribution of cardiac medical devices and consumables',
+  'Fokus': 'Focus',
+  'Kardiologi intervensi (cath lab)': 'Interventional cardiology (cath lab)',
+  'Pelanggan': 'Customers',
+  'RS pemerintah, RS TNI, RS BUMN, dan RS swasta': 'Government, military, state-owned, and private hospitals',
+  'Tentang perusahaan': 'About the company',
+  'Tentang PT Moya Multi Sarana': 'About PT Moya Multi Sarana',
+  'Kami mendistribusikan alat kesehatan jantung dan BMHP (bahan medis habis pakai), juga alat kedokteran dan perlengkapan rumah sakit lain, ke rumah sakit, klinik, dan fasilitas kesehatan milik pemerintah maupun swasta.':
+    'We distribute cardiac medical devices and medical consumables, along with other medical equipment and hospital supplies, to government and private hospitals, clinics, and healthcare facilities.',
+  'Yang kami layani setiap hari adalah bagian pengadaan, dokter spesialis, dan tim cath lab. Karena itu kami memegang tiga hal: mutu barang, harga yang masuk akal untuk pengadaan, dan orang yang bisa dihubungi setelah barang sampai.':
+    'Every day we work with procurement teams, specialist doctors, and cath lab staff. That is why we hold on to three things: product quality, prices that make sense for procurement, and people you can reach after the goods arrive.',
+  'Sebagai distributor alat kesehatan, kami mengikuti ketentuan perizinan dan tata kelola distribusi yang berlaku di Indonesia, dan terus menambah kemampuan tim agar produk yang kami bawa bisa bersaing.':
+    "As a medical device distributor, we follow Indonesia's licensing and distribution regulations, and we keep building our team's capabilities so the products we carry stay competitive.",
+  'Visi': 'Vision',
+  'Menjadi distributor alat kesehatan yang andal, terpercaya, dan berdaya saing di Indonesia.': 'To be a reliable, trusted, and competitive medical device distributor in Indonesia.',
+  'Misi': 'Mission',
+  'Kualitas': 'Quality',
+  'Menyediakan alat kesehatan bermutu dengan standar keamanan yang terjamin.': 'Provide quality medical devices with assured safety standards.',
+  'Kompetitif': 'Competitive',
+  'Menghadirkan produk dan layanan yang bisa bersaing di pasar alat kesehatan.': 'Offer products and services that can compete in the medical device market.',
+  'Konsumen': 'Customers',
+  'Memberikan pelayanan terbaik untuk setiap konsumen kami.': 'Give every one of our customers the best service.',
+  'Cara kami melayani rumah sakit': 'How we serve hospitals',
+  'Empat hal yang membedakan cara kerja kami dari sekadar mengirim barang.': 'Four things that make our work more than delivering goods.',
+  'Alat kesehatan jantung adalah bidang utama kami': 'Cardiac devices are our core field',
+  'Tim kami terbiasa dengan kebutuhan cath lab, dari alat sampai BMHP untuk tindakan kardiologi intervensi. Pertanyaan teknis dari dokter atau perawat bisa dijawab oleh orang yang memang menangani produk itu.':
+    'Our team knows what cath labs need, from devices to consumables for interventional cardiology procedures. Technical questions from doctors or nurses are answered by the people who actually handle the product.',
+  'Ada pendamping produk': 'Product support on site',
+  'Product manager dan product specialist kami datang ke rumah sakit, mulai dari pengenalan produk sampai pendampingan saat produk dipakai.':
+    'Our product managers and product specialists visit hospitals, from product introduction to support while the product is in use.',
+  'Registrasi diurus tim sendiri': 'Registration handled in-house',
+  'Kami punya registry officer yang khusus menangani perizinan produk, jadi urusan dokumen tidak dibebankan ke rumah sakit.':
+    'Our registry officer handles product licensing, so the paperwork is not left to the hospital.',
+  'Langsung dari produsen': 'Direct from manufacturers',
+  'Kami bekerja sama langsung dengan produsen alat kesehatan dari luar negeri, termasuk kerja sama OEM untuk merek milik perusahaan sendiri.':
+    'We work directly with international medical device manufacturers, including OEM partnerships for our own brands.',
+  'Struktur organisasi': 'Organization structure',
+  'Tiga direktorat: pengembangan bisnis dan produk, penjualan, serta keuangan dan umum.': 'Three directorates: business and product development, sales, and finance and general affairs.',
+  'rumah sakit mitra, pemerintah dan swasta': 'partner hospitals, government and private',
+  'provinsi, dari Palembang sampai Samarinda': 'provinces, from Palembang to Samarinda',
+  'rumah sakit mitra di luar Jabodetabek dan Banten': 'partner hospitals outside Greater Jakarta and Banten',
+  'Rumah sakit yang telah bekerja sama dengan kami': 'Hospitals we have worked with',
+  'RSUD dan RSUP, RS TNI dan BUMN, sampai jaringan RS swasta, dikelompokkan per wilayah.':
+    'Regional and central government hospitals, military and state-owned hospitals, and private hospital groups, listed by region.',
+  'Jabodetabek & Banten': 'Greater Jakarta & Banten',
+  'Jawa Tengah & DIY': 'Central Java & Yogyakarta',
+  'Jawa Barat': 'West Java',
+  'Jawa Timur': 'East Java',
+  'Sumatera': 'Sumatra',
+  'Minta penawaran atau tanya produk': 'Request a quote or ask about a product',
+  'Telepon kantor atau kirim email. Sebutkan nama rumah sakit dan kebutuhannya supaya tim kami bisa langsung menyiapkan jawaban.':
+    'Call our office or send an email. Mention the hospital name and what you need so our team can prepare an answer right away.',
+  'Alamat': 'Address',
+  'Buka di Google Maps': 'Open in Google Maps',
+  'Telepon': 'Phone',
+  'Distributor alat kesehatan jantung dan BMHP': 'Distributor of cardiac medical devices and consumables',
+  'Tautan': 'Links',
+  'PT Moya Multi Sarana. Hak cipta dilindungi.': 'PT Moya Multi Sarana. All rights reserved.',
+  // Label untuk pembaca layar
+  'PT Moya Multi Sarana, kembali ke atas': 'PT Moya Multi Sarana, back to top',
+  'Menu utama': 'Main menu',
+  'Buka menu': 'Open menu',
+  'Tutup menu': 'Close menu',
+  'Lompat ke wilayah': 'Jump to region',
+  'Pilih bahasa': 'Choose language',
+  // Judul tab dan deskripsi
+  'PT Moya Multi Sarana | Distributor Alat Kesehatan Jantung dan BMHP': 'PT Moya Multi Sarana | Cardiac Medical Devices and Consumables Distributor'
+};
+let lang = 'id';
+const norm = v => v.replace(/\s+/g, ' ').trim();
+function t(v) {
+  if (lang !== 'en') return v;
+  const k = norm(v);
+  if (EN[k]) return EN[k];
+  const m = k.match(/^(\d+) RS$/);
+  return m ? m[1] + (m[1] === '1' ? ' hospital' : ' hospitals') : v;
+}
+// Simpan teks asli (Indonesia) sekali saat halaman dimuat
+const textNodes = [];
+const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+  acceptNode: n => n.parentNode.closest('script,style') || !norm(n.nodeValue) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+});
+while (walker.nextNode()) textNodes.push([walker.currentNode, walker.currentNode.nodeValue]);
+const ariaEls = [...document.querySelectorAll('[aria-label]')].map(el => [el, el.getAttribute('aria-label')]);
+const metaDesc = document.querySelector('meta[name="description"]');
+const orig = { title: document.title, desc: metaDesc.content };
+const EN_DESC = 'PT Moya Multi Sarana distributes cardiac medical devices and consumables, focusing on interventional cardiology. Working with 50 government and private hospitals across 9 provinces in Indonesia.';
+
+function setLang(l) {
+  lang = l === 'en' ? 'en' : 'id';
+  textNodes.forEach(([n, id]) => {
+    const tr = t(id);
+    n.nodeValue = tr === id ? id : id.match(/^\s*/)[0] + tr + id.match(/\s*$/)[0];
+  });
+  ariaEls.forEach(([el, id]) => el.setAttribute('aria-label', t(id)));
+  document.documentElement.lang = lang;
+  document.title = t(orig.title);
+  metaDesc.content = lang === 'en' ? EN_DESC : orig.desc;
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  try { localStorage.setItem('moya-lang', lang); } catch (e) {}
+}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+// Default Bahasa Indonesia; ikuti ?lang=en atau pilihan pengunjung sebelumnya
+let saved = null;
+try { saved = new URLSearchParams(location.search).get('lang') || localStorage.getItem('moya-lang'); } catch (e) {}
+if (saved === 'en') setLang('en');
+
 // Menu mobile
 const menuBtn = document.getElementById('menuBtn');
 const mobileNav = document.getElementById('mobileNav');
 function setMenu(open) {
   mobileNav.classList.toggle('open', open);
   menuBtn.setAttribute('aria-expanded', String(open));
-  menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  menuBtn.setAttribute('aria-label', t(open ? 'Tutup menu' : 'Buka menu'));
 }
 menuBtn.addEventListener('click', () => setMenu(!mobileNav.classList.contains('open')));
 mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
